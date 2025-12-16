@@ -1,0 +1,13 @@
+﻿using n_layer_core.Models.Abstractions;
+
+namespace n_layer_core.Models
+{
+    public class Product : BaseEntity
+    {
+        public string Name { get; set; } = null!;
+        public decimal Price { get; set; }
+        public int Stock { get; set; }
+        public int CategoryId { get; set; }
+        public Category Category { get; set; }
+    }
+}

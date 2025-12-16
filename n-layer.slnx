@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="n-layer-api/n-layer-api.csproj" />
+  <Project Path="n-layer-core/n-layer-core.csproj" />
+  <Project Path="n-layer-repository/n-layer-repository.csproj" />
+  <Project Path="n-layer-service/n-layer-service.csproj" />
+</Solution>

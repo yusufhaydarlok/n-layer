@@ -1,0 +1,8 @@
+﻿namespace n_layer_core.Interfaces.Entities
+{
+    public interface IAuditEntity
+    {
+        public DateTime Created { get; set; }
+        public DateTime? Updated { get; set; }
+    }
+}
